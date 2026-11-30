@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Shiva17ag/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0152-maximum-product-subarray](https://github.com/Shiva17ag/DSA/tree/master/0152-maximum-product-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shiva17ag/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
@@ -23,4 +24,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shiva17ag/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
+## Hash Table
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/Shiva17ag/DSA/tree/master/0073-set-matrix-zeroes) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/Shiva17ag/DSA/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
