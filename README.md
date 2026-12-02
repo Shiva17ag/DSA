@@ -10,11 +10,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Shiva17ag/DSA/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Shiva17ag/DSA/tree/master/0152-maximum-product-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shiva17ag/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Shiva17ag/DSA/tree/master/0070-climbing-stairs) |
 | [1201-ugly-number-iii](https://github.com/Shiva17ag/DSA/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Shiva17ag/DSA/tree/master/3360-stone-removal-game) |
 ## Simulation
@@ -61,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Shiva17ag/DSA/tree/master/1201-ugly-number-iii) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Shiva17ag/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
