@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/Shiva17ag/DSA/tree/master/0844-backspace-string-compare) |
 | [3360-stone-removal-game](https://github.com/Shiva17ag/DSA/tree/master/3360-stone-removal-game) |
 ## Greedy
 |  |
@@ -67,4 +68,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shiva17ag/DSA/tree/master/0070-climbing-stairs) |
+## Two Pointers
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Shiva17ag/DSA/tree/master/0844-backspace-string-compare) |
+## String
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Shiva17ag/DSA/tree/master/0844-backspace-string-compare) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Shiva17ag/DSA/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
