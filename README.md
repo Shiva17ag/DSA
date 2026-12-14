@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Shiva17ag/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0152-maximum-product-subarray](https://github.com/Shiva17ag/DSA/tree/master/0152-maximum-product-subarray) |
+| [0682-baseball-game](https://github.com/Shiva17ag/DSA/tree/master/0682-baseball-game) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shiva17ag/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Dynamic Programming
 |  |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Shiva17ag/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Shiva17ag/DSA/tree/master/0844-backspace-string-compare) |
 | [3360-stone-removal-game](https://github.com/Shiva17ag/DSA/tree/master/3360-stone-removal-game) |
 ## Greedy
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Shiva17ag/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Shiva17ag/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shiva17ag/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 <!---LeetCode Topics End-->
